@@ -1,83 +1,42 @@
-# Socialização — modelo
-
-Apresentação aberta ao público externo em **04/12**. Com a autoavaliação individual, fecha a N3.
-O roteiro comentado está no PDF `extensao/socializacao.pdf`.
-
-A folha de registro do público, no fim deste arquivo, também é entregue **impressa** ao professor no
-dia — ela é evidência de alcance, e não dá para reconstruí-la depois.
-
----
+# Socialização — Entrega Final
 
 ## Roteiro
 
-Seis blocos, nesta ordem. O tempo total é anunciado no dia — depende de quantas equipes se
-apresentam. Guarde a maior fatia para a demonstração, que é o bloco mais longo e o que mais atrasa.
-
 | | O que dizer | O nosso conteúdo |
 | :-- | :-- | :-- |
-| 1 | O problema, com a pessoa dentro dele | |
-| 2 | O que é o produto e onde está no ar | |
-| 3 | Demonstração ao vivo, do ponto de vista de quem usa | |
-| 4 | Quem de fora usou, e o que essa pessoa disse | |
-| 5 | O que não deu certo, e o que aprendemos | |
-| 6 | O que fica no ar depois de 11/12, e com quem falar | |
-
-O quinto bloco costuma ser o mais valioso da apresentação inteira, e é o que as equipes cortam
-primeiro quando o tempo aperta. **Não corte.** A rubrica pontua ação que falhou e foi bem analisada
-acima de ação que deu certo sem ninguém saber explicar por quê.
+| 1 | O problema, com a pessoa dentro dele | Pessoas iniciantes e curiosas sobre tecnologia costumam achar que integrar sistemas e consumir dados da internet por programação é algo inacessível. Sem um guia prático e livre de jargões, quem tenta dar os primeiros passos trava logo na configuração do ambiente, na proteção de chaves de acesso (`.env`) ou no entendimento de mensagens de erro. |
+| 2 | O que é o produto e onde está no ar | Um roteiro prático passo a passo acompanhado de um script Python (`clima.py`) que ensina pessoas sem experiência prévia a consumir a API pública da OpenWeather para consultar o clima atual de Fortaleza no terminal. O projeto está publicado e aberto no GitHub: `https://github.com/evertonc-oliveira/ufc-extensao-api-openweather`. |
+| 3 | Demonstração ao vivo, do ponto de vista de quem usa | Apresentação do `README.md` como guia do usuário final, configuração da chave no arquivo `.env` a partir do `.env.example`, instalação das dependências no terminal e execução de `python clima.py` para exibir a temperatura e a condição climática atual, além das mensagens amigáveis em caso de erro de chave ou conexão. |
+| 4 | Quem de fora usou, e o que essa pessoa disse | Três convidados externos sem experiência prévia executaram o roteiro completo (2 presencialmente e 1 online via WhatsApp) e enviaram relatos positivos: Luiz disse que *"achou fácil e intuitivo"* e que *"mudou um pouco sua percepção"*; Ícaro destacou que *"a facilidade do tutorial ajudou muito a conseguir fazer funcionar"*; e Natan afirmou que achou *"simples e bem explicado"* e compreendeu melhor como APIs comunicam sistemas. |
+| 5 | O que não deu certo, e o que aprendemos | **1) Clareza e padronização da documentação:** Tivemos dificuldade inicial para estruturar o `README.md` com uma linguagem totalmente acessível a iniciantes sem cair em jargões técnicos, além de manter a padronização contínua dos registros (`evidencias.csv` e `diario-de-bordo.md`). Aprendemos a revisar o tutorial sob a ótica de quem nunca programou e a atualizar os registros semanalmente para evitar retrabalho. **2) Agenda e divisão da equipe:** Enfrentamos dificuldade para conciliar horários entre os integrantes e os convidados externos (resultando em uma semana sem avanços) e assimetria na divisão das tarefas técnicas. Aprendemos que combinar testes presenciais com acompanhamento remoto estruturado viabiliza o alcance do público sem bloqueios de agenda. |
+| 6 | O que fica no ar depois de 11/12, e com quem falar | O repositório completo (`README.md`, `clima.py`, `test_clima.py` e arquivos de licença aberta) permanece público e reutilizável no GitHub (`https://github.com/evertonc-oliveira/ufc-extensao-api-openweather`). Dúvidas, sugestões ou cópias para estudo podem ser encaminhadas pela aba *Issues* do repositório para a equipe (Everton, Raynnara e Jonathan). |
 
 ## Roteiro da demonstração
 
-O passo a passo exato do que será feito na tela, na ordem. Ensaiado, cronometrado, e do ponto de
-vista de quem usa — não do código.
+1. Abrir a página pública do repositório (`https://github.com/evertonc-oliveira/ufc-extensao-api-openweather`) e apresentar a estrutura do `README.md` (7 passos desde a instalação do Python e criação da conta gratuita na OpenWeather até a execução).
+2. No terminal aberto na pasta do projeto, executar `copy .env.example .env` (Windows) ou `cp .env.example .env` (Linux), abrir o arquivo `.env` e mostrar onde o usuário cola sua chave (`OPENWEATHER_API_KEY=...`), seguido da instalação dos pacotes com `pip install requests python-dotenv`.
+3. Executar `python clima.py` e exibir a saída limpa no terminal (`Local: Fortaleza`, `Temperatura`, `Condição` e os créditos da OpenWeather sob ODbL), demonstrando também como o programa orienta o usuário caso a chave esteja incorreta ou haja falha de conexão.
 
-1.
-2.
-3.
-
-**Plano B para queda de rede:** (link da gravação, ou onde estão as capturas de tela em sequência)
+**Plano B para queda de rede:** Capturas de tela sequenciais da execução local e dos testes externos armazenadas na pasta `evidencias/` do repositório e execução offline da suíte de testes simulados (`python -m unittest test_clima.py`).
 
 ## Convites
 
-Convidar é parte do trabalho, não formalidade.
-
 | Quem convidamos (vínculo) | Como convidamos | Data | Confirmou? |
 | :-- | :-- | :-- | :-- |
-| | | | |
-| | | | |
+| Estudante externo sem experiência prévia (Convidado 1 — Luiz) | Mensagem direta via WhatsApp | 01/10/2026 | Sim (teste presencial realizado em 07/11) |
+| Estudante externo sem experiência prévia (Convidado 2 — Ícaro) | Mensagem direta via WhatsApp | 01/10/2026 | Sim (teste presencial realizado em 21/11) |
+| Estudante externo sem experiência prévia (Convidado 3 — Natan) | Mensagem direta via WhatsApp | 01/10/2026 | Sim (teste online realizado em 25/11) |
 
 ## Registro do público externo
 
-Preencher **durante** o evento, não no fim e não de memória. Esta folha alimenta a coluna
-`alcance_obtido` do relatório anual de extensão do curso.
-
-Registre o **vínculo** ("professora da rede municipal", "servidora da secretaria") — já basta, e é
-preferível ao nome completo. Contato só com autorização explícita, e nunca no repositório público.
-
 | Nome ou vínculo | Como soube da ação | Contato, se autorizar |
 | :-- | :-- | :-- |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Sem participantes externos presentes na sessão de 04/12 (encontro realizado em formato de conversa coletiva com a turma) | — | — |
 
-**Total de pessoas de fora presentes:**
+**Total de pessoas de fora presentes:** 0 na sessão de 04/12 (3 usuários externos alcançados ao longo do projeto, registrados em `evidencias.csv`).
 
 ## Depois da apresentação
 
-Escreva no mesmo dia, enquanto está fresco — isto entra na autoavaliação e no diário, e vira linha
-do `evidencias.csv`.
-
-- **A pergunta que não soubemos responder:**
-- **O que alguém de fora disse que não esperávamos ouvir:**
-- **O que mudaríamos no produto por causa do que ouvimos hoje:**
-
-## Antes do dia
-
-- [ ] Convidamos ao menos uma pessoa de fora, com antecedência.
-- [ ] A demonstração foi ensaiada no tempo previsto, do início ao fim.
-- [ ] Temos plano B gravado para o caso de a rede cair.
-- [ ] O bloco sobre o que não deu certo está no roteiro.
-- [ ] A folha de registro está impressa.
-- [ ] Cada integrante trouxe a sua autoavaliação.
+- **A pergunta que não soubemos responder:** Não houve perguntas técnicas direcionadas à equipe, pois o encontro ocorreu em formato de conversa coletiva com a turma.
+- **O que alguém de fora disse que não esperávamos ouvir:** Não houve participantes externos presentes na sessão de 04/12; na conversa coletiva com a turma, destacou-se a troca sobre os desafios reais de engajar público externo e manter a regularidade das entregas ao longo do semestre.
+- **O que mudaríamos no produto por causa do que ouvimos hoje:** Nada de muito específico, o projeto seguiu bem durante o semestre, talvez detalhes mais técnicos mesmo.
