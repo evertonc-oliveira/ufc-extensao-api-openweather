@@ -12,6 +12,7 @@ marco-2.md export-ignore
 marco-3.md export-ignore
 plano-de-acao.md export-ignore
 socializacao.md export-ignore
+autoavaliacao-everton.md export-ignore
 
 # Ignora arquivos de teste e configuração do Git
 test_clima.py export-ignore
